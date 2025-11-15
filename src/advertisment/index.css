@@ -1,0 +1,44 @@
+.advertisment-img-show-place {
+    background-color: rgb(226, 225, 225);
+}
+
+.advertisment-browse-btn {
+    border: 0;
+    background-color: rgba(198, 0, 1, 255);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.advertisment-upload-btn {
+    border: 0;
+    background-color: green;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.advertisment-close-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.trending-news-header-underline {
+    border: 2px solid #c60001;
+    width: 30px;
+    margin-bottom: 15px;
+    margin-top: -5px;
+}
